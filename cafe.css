@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&family=Pacifico&display=swap');
+
+body{
+    color: white;
+    font-size: 20px;
+    background-image: url(images/beans.jpg);    
+}
+
+h1,h2, p{
+    text-align: center;    
+}
+
+p{
+     font-family: 'Montserrat', sans-serif;     
+}
+
+.menu{
+    background-color:  rgba(0,0,0,0.85);
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px; 
+    max-width: 500px;
+    width: 80%   
+}
+
+hr{
+    height: 2px;
+    width: 140px;
+    background-color: burlywood;
+    border-color: burlywood;
+}
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    color: white;
+}
+
+h2{
+    color: burlywood;    
+}
+
+
+.drinks p{
+    display: inline-block;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.flavor, .snacks{
+    text-align: left;
+    width: 75%;
+}
+
+.price{
+    text-align: right;
+    width: 25%;
+}
+
+a{
+    color: burlywood;    
+}
+
+a:visited{
+    color: burlywood;
+}
+
+a:hover{
+    color: blue;
+}
+
+a:active{
+    color: brown;
+}
+
+.bottom-line{
+    margin-top: 30px;
+    width:100%;    
+}
+
+img{
+    display:block;
+    margin-left: auto;
+    margin-right:auto;
+    width:140px;
+}
+.established{
+    font-style: italic;
+    font-family: 'Pacifico', cursive;
+}
+
+@media (max-width: 600px) {
+  .menu {
+    width: 95%;
+    padding: 10px;
+  }
+  body {
+    font-size: 16px;
+  }
+}
